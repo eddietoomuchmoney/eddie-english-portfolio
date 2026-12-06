@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eddie's English Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated background (no need to edit) -->
+  <div class="bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid"></div>
+    <canvas id="particles"></canvas>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <p class="eyebrow"><span class="dot"></span> English Class &middot; Portfolio</p>
+    <h1 class="title" data-text="Eddie's English Portfolio">Eddie's English Portfolio</h1>
+    <p class="tagline">Five projects. One year. Pick a tab to explore.</p>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Projects">
+    <button class="tab" role="tab" id="tab-meme" aria-controls="meme" data-tab="meme">
+      <span class="tab-num">01</span><span class="tab-label">Meme</span>
+    </button>
+    <button class="tab" role="tab" id="tab-curation" aria-controls="curation" data-tab="curation">
+      <span class="tab-num">02</span><span class="tab-label">Curation</span>
+    </button>
+    <button class="tab" role="tab" id="tab-about-me" aria-controls="about-me" data-tab="about-me">
+      <span class="tab-num">03</span><span class="tab-label">About Me</span>
+    </button>
+    <button class="tab" role="tab" id="tab-remix" aria-controls="remix" data-tab="remix">
+      <span class="tab-num">04</span><span class="tab-label">Remix</span>
+    </button>
+    <button class="tab" role="tab" id="tab-curation-reflection" aria-controls="curation-reflection" data-tab="curation-reflection">
+      <span class="tab-num">05</span><span class="tab-label">Circulation Reflection</span>
+    </button>
+    <span class="tab-indicator" aria-hidden="true"></span>
+  </nav>
+
+  <main>
+
+    <!-- =====================================================
+         PROJECT 1: MEME
+         Replace the "coming soon" box with your own content.
+         Copy-paste examples are in HOW-TO-EDIT.md
+         ===================================================== -->
+    <section class="panel" id="meme" role="tabpanel" aria-labelledby="tab-meme">
+      <div class="panel-head">
+        <span class="panel-num">01</span>
+        <div>
+          <h2>Meme</h2>
+          <span class="status done">Complete</span>
+        </div>
+      </div>
+      <div class="content">
+
+        <!-- ▼▼▼ START EDITING HERE ▼▼▼ -->
+        <p>Here are the five memes I made for this project.</p>
+
+        <div class="embed">
+          <iframe src="https://www.canva.com/design/DAHVSSW6Rys/Suni2ST4pdFYCsNaL0IPuw/view?embed" title="Eddie's 5 memes" loading="lazy" allowfullscreen></iframe>
+        </div>
+
+        <p><a href="https://www.canva.com/design/DAHVSSW6Rys/Suni2ST4pdFYCsNaL0IPuw/view" target="_blank">Open the memes in Canva</a></p>
+        <!-- ▲▲▲ STOP EDITING HERE ▲▲▲ -->
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROJECT 2: CURATION
+         ===================================================== -->
+    <section class="panel" id="curation" role="tabpanel" aria-labelledby="tab-curation">
+      <div class="panel-head">
+        <span class="panel-num">02</span>
+        <div>
+          <h2>Curation</h2>
+          <span class="status done">Complete</span>
+        </div>
+      </div>
+      <div class="content">
+
+        <!-- ▼▼▼ START EDITING HERE ▼▼▼ -->
+        <h3>Raffi Painting</h3>
+
+        <figure class="pic pic-narrow">
+          <img src="images/painting.jpg" alt="Acrylic portrait of a friend with short dark curly hair, wearing a maroon sweater with a pink V-neck collar, against a textured golden-yellow background">
+        </figure>
+
+        <p>This is a portrait of my friend that I completed in December of 2025, and I used acrylic paint to create it with several paint brushes. I made it for a school project in art class and it displays my creativity, my drive to improve because it was in an advanced placement art class, patience because it took lots of time, and confidence.</p>
+
+        <h3>Outfit Carousel</h3>
+
+        <div class="carousel" aria-roledescription="carousel" aria-label="Outfit Carousel">
+          <div class="carousel-track" tabindex="0">
+            <figure class="slide"><img src="images/outfit1.jpg" alt="Outfit photo 1: hands on hips in a teal and navy patterned zip hoodie, gray jeans and black Nikes in a backyard"></figure>
+            <figure class="slide"><img src="images/outfit2.jpg" alt="Outfit photo 2: holding the hoodie collar up near the face"></figure>
+            <figure class="slide"><img src="images/outfit3.jpg" alt="Outfit photo 3: arms relaxed at sides, looking down"></figure>
+            <figure class="slide"><img src="images/outfit4.jpg" alt="Outfit photo 4: adjusting the hoodie zipper"></figure>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Previous photo">&#8249;</button>
+          <button class="carousel-btn next" type="button" aria-label="Next photo">&#8250;</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <p>These are 4 pictures that I took of myself on a tripod in May of 2026. I took the photos for content to post on my Instagram and my TikTok. They show my sense of creativity in creating an outfit that matches the environment and my confidence for being in front of a camera.</p>
+
+        <h3>Workout Planner App</h3>
+
+        <div class="carousel carousel-wide" aria-roledescription="carousel" aria-label="Workout Planner App screenshots">
+          <div class="carousel-track" tabindex="0">
+            <figure class="slide"><img src="images/workout1.jpg" alt="Workout Planner app, Plan builder tab: a form asking for your goal, days per week, equipment and experience level, with a Build My Plan button"></figure>
+            <figure class="slide"><img src="images/workout2.jpg" alt="Workout Planner app, Personal bests tab: a Log a Lift form with exercise, weight, unit, reps and date fields and a Save Lift button"></figure>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Previous screenshot">&#8249;</button>
+          <button class="carousel-btn next" type="button" aria-label="Next screenshot">&#8250;</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <p>This is a workout app I personally designed with AI. I did this for a class in school this semester called ConnectAI with Claude Code. The app is a workout planning app. You enter your personal requirements in and it builds you a full, weekly workout plan. There is also a section to track your lifts. This shows my creativity, drive to improve because I am doing AI projects constantly, and my skills in AI development.</p>
+
+        <h3>Curator's Notes</h3>
+
+        <p>My three artifacts span about a year, and together they show me growing from making art by hand to building with technology. The painting I did of my friend Raffi, finished in December 2025, was my most patient work because painting an acrylic portrait in an AP Art class forced me to slow down, study a real person, and improve one day at a time since this portrait took several days. With the outfit pictures, I styled an outfit to match its setting and posed in front of a tripod to create content for Instagram and TikTok, so I was both the creator and the subject. The Workout Planner App, built this semester in ConnectAI with Claude Code, focuses more on what I can do with technology and less on my physical art skills. These pieces relate together in creativity, confidence, and a drive to improve. Each began as an idea I had to figure out how to carry out, whether with a brush, a camera, or code. The painting and photographs are visual, so they communicate mood and personality without explanation. The app was designed to help someone who is new to working out and eliminate the work of doing research to find out what workouts work for you. Looking at the artifacts together, I realize that making things that connect with an audience is important to me.</p>
+        <!-- ▲▲▲ STOP EDITING HERE ▲▲▲ -->
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROJECT 3: ABOUT ME
+         ===================================================== -->
+    <section class="panel" id="about-me" role="tabpanel" aria-labelledby="tab-about-me">
+      <div class="panel-head">
+        <span class="panel-num">03</span>
+        <div>
+          <h2>About Me</h2>
+          <span class="status done">Complete</span>
+        </div>
+      </div>
+      <div class="content">
+
+        <!-- ▼▼▼ START EDITING HERE ▼▼▼ -->
+        <figure class="pic pic-narrow">
+          <img src="images/about-me.jpg" alt="Eddie in a red graduation gown with a white and gold stole, standing with his family in front of their house">
+        </figure>
+
+        <p>My name is Eddie Gaston. I am a 19 year old Business student at the University of Connecticut. I am originally from right outside of Boston Massachusetts, a town called Waltham. I am an athlete, specifically a basketball player who also likes to lift weights. I also have several hobbies that I enjoy such as making art, experimenting with artificial intelligence, learning about the stock market, and I like fashion. I have a lot of experience with content creation which is also another one of my big interests.</p>
+
+        <p>I love to be outside in nature especially with my dog, my family and friends. When I am older, I will own my own business and live somewhere warmer than Connecticut. I am a big advocate for overall health and I love to work on myself. I was even an exercise science major before I switched to business, but I did not want to do that much school. I enjoy having routines and practicing skills that make me more disciplined and hardworking so that I can reach my goal of being a business owner like my mother.</p>
+        <!-- ▲▲▲ STOP EDITING HERE ▲▲▲ -->
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROJECT 4: REMIX
+         ===================================================== -->
+    <section class="panel" id="remix" role="tabpanel" aria-labelledby="tab-remix">
+      <div class="panel-head">
+        <span class="panel-num">04</span>
+        <div>
+          <h2>Remix</h2>
+          <span class="status done">Complete</span>
+        </div>
+      </div>
+      <div class="content">
+
+        <!-- ▼▼▼ START EDITING HERE ▼▼▼ -->
+        <h3>Remix</h3>
+
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" aria-label="My remix video, 14 seconds">
+            <source src="videos/remix.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="videos/remix.mp4">Download it here.</a>
+          </video>
+        </div>
+        <p>For my Remix project, I decided to make a funny video comparing how I throw a frisbee to my friend versus how my friend throws it back to me. The main assets I used were multiple short video clips that I recorded myself on my phone. Each time the video cuts to a different shot, it is a separate clip that I recorded. Some clips were filmed near a lake, while others were filmed in front of a house or in a yard. I combined these clips to make the video more entertaining and create a funny comparison. All of the footage is my own original content.</p>
+
+        <p>Another asset I used was the text captions, which say "How I throw to bro vs..." and "How bro throw to me" with emojis. I added these to help explain the joke and make the video funnier. I also used a TikTok sound called "welcome to my crib (super slowed)" by AERO. I chose this audio because I thought it matched the funny vibe of the video. The editing was also important because I arranged the clips in a certain order and timed the cuts to make the comparison more entertaining.</p>
+
+        <p>Overall, my goal was to take a bunch of separate frisbee clips and turn them into one funny video using editing, captions, and music. I wanted to show how combining different videos can create a new meaning.</p>
+        <!-- ▲▲▲ STOP EDITING HERE ▲▲▲ -->
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROJECT 5: CURATION REFLECTION
+         ===================================================== -->
+    <section class="panel" id="curation-reflection" role="tabpanel" aria-labelledby="tab-curation-reflection">
+      <div class="panel-head">
+        <span class="panel-num">05</span>
+        <div>
+          <h2>Circulation Reflection</h2>
+          <span class="status done">Complete</span>
+        </div>
+      </div>
+      <div class="content">
+
+        <!-- ▼▼▼ START EDITING HERE ▼▼▼ -->
+        <h3>Reflection Video</h3>
+
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" aria-label="My curation reflection video, about 3 minutes">
+            <source src="videos/curation.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="videos/curation.mp4">Download it here.</a>
+          </video>
+        </div>
+
+        <details class="transcript">
+          <summary>Read the transcript</summary>
+          <p>Hi, I'm Eddie Gaston, a business student at the University of Connecticut, and this is my reflection on my portfolio.</p>
+          <p>When I started this project, I thought of it as a school assignment. By the end, it felt like a real introduction to who I am. My portfolio shows me as a student who is curious, creative, and always trying to improve. It also shows the beginning of a professional: someone who wants to own a business one day and is already practicing the skills to get there.</p>
+          <p>For my curation, I chose three artifacts: a painting of my friend Raffi, a carousel of outfit photos, and a workout planner app I built with AI. I picked them because each one shows a different side of me, and together they show growth, from making art by hand to building with technology. My curator's notes explain how they connect: creativity, confidence, and a drive to improve.</p>
+          <p>My remix is a short video I made from my own frisbee clips, with captions and a TikTok sound. It shows that I can take separate pieces and edit them into something with a new meaning.</p>
+          <p>Several design elements connect everything. I used the same dark purple and pink color scheme, the same fonts, and the same tab layout on every page, so the site feels like one connected space and not five separate assignments.</p>
+          <p>Accessibility mattered to me while I built it. Every image has alt text that describes it, the carousels work with a keyboard as well as a mouse, the light text stands out against the dark background, and the animations turn off for people who prefer less motion. This video has captions and a written transcript.</p>
+          <p>Peer feedback helped me see my work the way a first-time viewer does. Things that were obvious to me were not always clear to someone else, so I learned to explain my choices better and to simplify when something felt confusing. Working with classmates also taught me that other people notice things I miss, and that sharing work early makes it stronger.</p>
+          <p>I also thought about the habits of practice from class. I collected and curated by choosing only the work that told my story. I contextualized each piece with a description so viewers understand why it matters. I engaged with the ideas from class by thinking about how different modes work differently. And I thought about circulation by building a site that can be shared with a single link.</p>
+          <p>What I learned about multimodal composition is that no single mode does everything. An image can show mood instantly, but words explain the thinking behind it, and video adds timing and sound. The strongest work combines them.</p>
+          <p>In the future, I can adapt this portfolio for internship and job applications by swapping in my business projects. As I build my own business one day, it can also work as a personal brand that shows clients and partners what I can create.</p>
+          <p>Thank you for watching.</p>
+        </details>
+        <!-- ▲▲▲ STOP EDITING HERE ▲▲▲ -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Eddie &middot; English Portfolio</p>
+  </footer>
+
+  <!-- Click-to-enlarge image viewer (no need to edit) -->
+  <div class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <img alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
